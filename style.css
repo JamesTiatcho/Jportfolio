@@ -244,28 +244,97 @@ body{
 }
 
 .about{
-    min-height:80vh;
     background:#ffffff;
+    padding:80px 20px;
     display:flex;
     justify-content:center;
     align-items:center;
-    padding:80px 20px;
     text-align:center;
-    margin-top: -120px;
+    margin-top: -25px;
+}
+
+.about-content{
+    max-width:1000px;
+    width:100%;
 }
 
 .about h2{
     font-size:36px;
     color:#facc15;
-    margin-bottom:30px;
-    margin-top: 90px;
+    margin-bottom:20px;
+    font-weight:800;
 }
 
 .about p{
-    max-width:700px;
+    max-width:850px;
+    margin:auto;
     font-size:18px;
     line-height:1.8;
-    color:#000000;
+    color:#333;
+}
+
+.skills-title{
+    margin-top:45px;
+    font-size:42px;
+    color:#facc15;
+    font-weight:800;
+}
+
+.skills-grid{
+    margin-top:35px;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(90px,1fr));
+
+    gap:25px;
+
+    align-items:center;
+    justify-items:center;
+}
+
+.skills-grid img{
+    width:75px;
+    height:75px;
+    object-fit:contain;
+
+    transition:.3s ease;
+}
+
+.skills-grid img:hover{
+    transform:scale(1.15);
+}
+
+@media(max-width:768px){
+
+    .about h2{
+        font-size:38px;
+    }
+
+    .skills-title{
+        font-size:32px;
+    }
+
+    .about p{
+        font-size:15px;
+    }
+
+    .skills-grid{
+        grid-template-columns:
+        repeat(auto-fit,minmax(70px,1fr));
+    }
+
+    .skills-grid img{
+        width:60px;
+        height:60px;
+    }
+
+}
+
+.center-logo{
+    grid-column:1 / -1;
+    justify-self:center;
 }
 
 .fade-in-element{
@@ -281,7 +350,7 @@ body{
 
 .project{
     min-height:100vh;
-    background:#ffffff;
+    background:#000000;
     padding:80px 20px;
     text-align:center;
     margin-top: -25px;
@@ -304,7 +373,7 @@ body{
 
 .project-card{
     position:relative;
-    background:#111;
+    background:#b1b1b1;
     border-radius:20px;
     padding:20px;
     box-shadow:0 0 25px rgba(250,204,21,0.12);
@@ -440,7 +509,7 @@ body{
 
 .certifications{
     min-height:100vh;
-    background:#000;
+    background:#ffffff;
     display:flex;
     flex-direction:column;
     justify-content:center;
