@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>James Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="hero" id="home">
+    <nav class="navbar">
+        <div class="logo"><span>James</span>zzz</div>
+        <div class="nav-links">
+            <a href="#home">HOME</a>
+            <a href="#project">PROJECT</a>
+            <a href="#certifications">CERTIFICATE</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+            <a href="https://github.com/JamesTiatcho" target="_blank">
+                <img src="picture/github.png" alt="GitHub">
+            </a>
+            <a href="https://www.linkedin.com/in/james-tiatcho-00aa8a3aa" target="_blank">
+                <img src="picture/link.png" alt="LinkedIn">
+            </a>
+        </div>
+    </nav>
+
+    <div class="hero-content">
+        <div class="text-box">
+            <p>Hi, I’m James,</p>
+            <h1>I’M A <span>SOFTWARE</span><br>DEVELOPER</h1>
+            <p>
+                I am a <strong>Magna Cum Laude</strong> graduate in Information Technology with a strong passion
+                for software development and continuous learning.
+            </p>
+
+            <a href="Tiatcho_James-CV.pdf" id="downloadCv" class="cv-btn">Download my CV</a>
+        </div>
+
+        <div class="avatar">
+            <video id="profileVideo" playsinline muted>
+                <source src="picture/vid.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </div>
+    </div>
+</section>`
+
+<section class="project -content fade-in-element" id="project">
+    <h2 class="project-title fade-in-element">My Projects</h2>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <button class="project-btn prev">&#10094;</button>
+
+            <div class="project-slider">
+                <div class="project-slides active"><img src="projects/menu/m1.png"></div>
+                <div class="project-slides"><img src="projects/menu/m2.png"></div>
+                <div class="project-slides"><img src="projects/menu/m3.png"></div>
+                <div class="project-slides"><img src="projects/menu/m4.png"></div>
+                <div class="project-slides"><img src="projects/menu/m5.png"></div>
+            </div>
+
+            <button class="project-btn next">&#10095;</button>
+
+            <h3>Menu Recipe Item</h3>
+
+            <div class="project-options">
+                <button class="popup-btn"
+                data-title="Menu Recipe Item"
+                data-content="
+                <p>A food recipe web application with interactive menu browsing and responsive design.</p>
+                
+                <p><strong>Role:</strong> Full-stack Developer .<br> <strong>Tech:</strong> HTML, CSS, JavaScript, Php, MySQL.</p>
+                ">
+                Details
+                </button>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <button class="project-btn prev">&#10094;</button>
+
+            <div class="project-slider">
+                <div class="project-slides active"><img src="projects/skintone/s1.png"></div>
+                <div class="project-slides"><img src="projects/skintone/s2.png"></div>
+                <div class="project-slides"><img src="projects/skintone/s3.png"></div>
+                <div class="project-slides"><img src="projects/skintone/s4.png"></div>
+            </div>
+
+            <button class="project-btn next">&#10095;</button>
+
+            <h3>SkinTone Recognition</h3>
+
+            <div class="project-options">
+                <button class="popup-btn"
+                data-title="SkinTone Recognition"
+                data-content="
+                <p>Designed and developed a full-stack web application that generates adaptive color recommendation based on facial skin tone.</p>
+                
+                <p><strong>Role:</strong> Full-stack Developer .<br> <strong>Tech:</strong> HTML, CSS, JavaScript, Python, Flask Framework, MySQL.</p>
+                            
+                <p><strong>Publication:</strong> 
+                <a href='https://www.researchgate.net/publication/381320787' target='_blank'>
+                AI-Enhanced Facial Skin Tone-Adaptive Color Generator</p>
+                ">
+                Details
+                </button>
+
+                <a href="https://www.researchgate.net/publication/381320787" 
+                    target="blank" 
+                    class="popup-lng">
+                    Publication
+                </a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <button class="project-btn prev">&#10094;</button>
+
+            <div class="project-slider">
+                <div class="project-slides active"><img src="projects/tutormatching/t1.jpg"></div>
+                <div class="project-slides"><img src="projects/tutormatching/t2.jpg"></div>
+                <div class="project-slides"><img src="projects/tutormatching/t3.jpg"></div>
+                <div class="project-slides"><img src="projects/tutormatching/t4.jpg"></div>
+            </div>
+
+            <button class="project-btn next">&#10095;</button>
+
+            <h3>Smart Tutoring</h3>
+
+            <div class="project-options">
+                <button class="popup-btn"
+                data-title="Smart Tutoring"
+                data-content="
+                <p>A tutor-student matching platform for efficient academic assistance.</p>
+                
+                <p><strong>Role:</strong> Full-stack Developer .<br> <strong>Tech:</strong> HTML, CSS, JavaScript, Python, Flask Framework, MySQL.</p>
+                            
+                <p><strong>Publication:</strong> 
+                <a href='https://ieeexplore.ieee.org/document/10927932' target='_blank'>
+                Smart Tutoring: Subject Assessor with Targeted Tutor Matching and Real-Time Emotion Engagement Analysis
+                </a>
+                </p>
+                ">
+                Details
+                </button>
+
+                <a href="https://ieeexplore.ieee.org/document/10927932" 
+                    target="blank" 
+                    class="popup-lng">
+                    Publication
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="certifications -content fade-in-element" id="certifications">
+
+    <h2 class="cert-title">Certifications</h2>
+
+    <div class="carousel-container">
+
+        <button class="arrow left">&#10094;</button>
+
+        <div class="carousel">
+
+            <div class="cert-item">
+                <img src="certificate/c1.png">
+
+                <div class="cert-info">
+                    <h3>ICCA 2024</h3>
+                    <p>International Conference on Computer and Applications</p>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <img src="certificate/c2.png">
+
+                <div class="cert-info">
+                    <h3>Introduction to Cybersecurity</h3>
+                    <p>Verified by Cisco Networking Academy</p>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <img src="certificate/c3.png">
+
+                <div class="cert-info">
+                    <h3>Introduction to AI</h3>
+                    <p>Verified by AWS Training & Certification</p>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <img src="certificate/c1.jpg">
+
+                <div class="cert-info">
+                    <h3>Magna Cum Laude</h3>
+                    <p>Pamantasan ng Lungsod ng Maynila</p>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="arrow right">&#10095;</button>
+
+    </div>
+
+</section>
+
+<section class="about" id="about">
+    <div class="about-content fade-in-element">
+        <h2>Profile Summary</h2>
+        <p>
+            An Information Technology enthusiast with strong academic performance and hands-on experience in web development and AI-based
+            systems. Skilled in developing user-centered applications using modern technologies, and eager to continuously learn and apply
+            innovative IT solutions in real-world environments.
+        </p>
+    </div>
+</section>
+
+<section class="contact-section" id="contact">
+
+    <div class="contact-box fade-in-element">
+
+        <h2>Contact Me</h2>
+
+        <div class="contact-info">
+
+            <div class="contact-item">
+                <div class="contact-icon">✉</div>
+
+                <div class="contact-text">
+                    <span>EMAIL</span>
+                    <p>jamestiatcho@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-icon">⌘</div>
+
+                <div class="contact-text">
+                    <span>GITHUB</span>
+
+                    <a href="https://github.com/JamesTiatcho" target="_blank">
+                        github.com/JamesTiatcho
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-icon">in</div>
+
+                <div class="contact-text">
+                    <span>LINKEDIN</span>
+
+                    <a href="https://linkedin.com/in/james-tiatcho" target="_blank">
+                        linkedin.com/in/james-tiatcho
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<div id="cvModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Download CV</h2>
+    <p>Do you want to download my CV?</p>
+    <a href="Tiatcho_James-CV.pdf" download class="cv-btn">Yes, Download</a>
+  </div>
+</div>
+
+<div id="projectModal" class="project-modal">
+    <div class="project-modal-content">
+        <span class="close-project">&times;</span>
+
+        <h2 id="modalTitle"></h2>
+
+        <div id="modalText"></div>
+    </div>
+</div>
+
+<script>
+document.getElementById('downloadCv').addEventListener('click', function(e) {
+    e.preventDefault();
+    document.getElementById('cvModal').style.display = 'flex';
+});
+
+document.querySelector('.close').addEventListener('click', function() {
+    document.getElementById('cvModal').style.display = 'none';
+});
+
+window.addEventListener('click', function(e) {
+    if(e.target == document.getElementById('cvModal')){
+        document.getElementById('cvModal').style.display = 'none';
+    }
+});
+
+const faders = document.querySelectorAll('.fade-in-element');
+
+const appearOptions = {
+    threshold: 0.1,
+    rootMargin: "0px 0px -50px 0px"
+};
+
+const appearOnScroll = new IntersectionObserver(function(entries, observer){
+    entries.forEach(entry => {
+        if(!entry.isIntersecting){
+            return;
+        } else {
+            entry.target.classList.add('appear');
+            observer.unobserve(entry.target);
+        }
+    });
+}, appearOptions);
+
+faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+});
+
+const video = document.getElementById("profileVideo");
+
+video.addEventListener("mouseenter", () => {
+    video.play();
+});
+
+video.addEventListener("mouseleave", () => {
+    video.pause();
+    video.currentTime = 0; // reset
+});
+
+video.addEventListener("touchstart", () => {
+    if(video.paused){
+        video.play();
+    }else{
+        video.pause();
+    }
+});
+
+document.querySelectorAll('.project-card').forEach(card => {
+    let slides = card.querySelectorAll('.project-slides');
+    let current = 0;
+
+    const showSlide = (index) => {
+        slides.forEach(slide => slide.classList.remove('active'));
+        slides[index].classList.add('active');
+    };
+
+    card.querySelector('.next').addEventListener('click', () => {
+        current = (current + 1) % slides.length;
+        showSlide(current);
+    });
+
+    card.querySelector('.prev').addEventListener('click', () => {
+        current = (current - 1 + slides.length) % slides.length;
+        showSlide(current);
+    });
+});
+const projectModal = document.getElementById("projectModal");
+const modalTitle = document.getElementById("modalTitle");
+const modalText = document.getElementById("modalText");
+
+document.querySelectorAll(".popup-btn").forEach(button => {
+    button.onclick = function(){
+        modalTitle.textContent = this.dataset.title;
+        modalText.innerHTML = this.dataset.content;
+        projectModal.style.display = "flex";
+    };
+});
+
+document.querySelector(".close-project").onclick = function(){
+    projectModal.style.display = "none";
+};
+
+window.onclick = function(e){
+    if(e.target == projectModal){
+        projectModal.style.display = "none";
+    }
+};
+
+const carousel = document.querySelector(".carousel");
+const items = document.querySelectorAll(".cert-item");
+
+const total = items.length;
+const angle = 360 / total;
+
+items.forEach((item, i) => {
+    item.style.transform = `
+        rotateY(${i * angle}deg)
+        translateZ(300px)
+    `;
+});
+
+let currentRotation = 0;
+
+document.querySelector(".right").addEventListener("click", () => {
+    currentRotation -= angle;
+
+    carousel.style.transform = `
+        rotateY(${currentRotation}deg)
+    `;
+});
+
+document.querySelector(".left").addEventListener("click", () => {
+    currentRotation += angle;
+
+    carousel.style.transform = `
+        rotateY(${currentRotation}deg)
+    `;
+});
+</script>
+
+</body>
+</html>
