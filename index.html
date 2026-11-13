@@ -1,461 +1,1927 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>James Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="James Tiatcho - IT Developer Officer, ERPNext, Frappe and Python Developer">
+  <title>James Tiatcho | IT Developer Officer</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 
-<link rel="stylesheet" href="style.css">
+  <noscript>
+    <style>
+      #preloader { display: none !important; }
+      .reveal { opacity: 1 !important; translate: none !important; }
+    </style>
+  </noscript>
 </head>
-
 <body>
 
-<section class="hero" id="home">
-    <nav class="navbar">
-        <div class="logo"><span>James</span>zzz</div>
-        <div class="nav-links">
-            <a href="#home">HOME</a>
-            <a href="#project">PROJECT</a>
-            <a href="#certifications">CERTIFICATE</a>
-            <a href="#about">ABOUT</a>
-            <a href="#contact">CONTACT</a>
-            <a href="https://github.com/JamesTiatcho" target="_blank">
-                <img src="picture/github.png" alt="GitHub">
-            </a>
-            <a href="https://www.linkedin.com/in/james-tiatcho-00aa8a3aa" target="_blank">
-                <img src="picture/link.png" alt="LinkedIn">
-            </a>
-        </div>
-    </nav>
-
-    <div class="hero-content">
-        <div class="text-box">
-            <p>Hi, I’m James,</p>
-            <h1>I’M A <span>SOFTWARE</span><br>DEVELOPER</h1>
-            <p>
-                I am a <strong>Magna Cum Laude</strong> graduate in Information Technology with a strong passion
-                for software development and continuous learning.
-            </p>
-
-            <a href="Tiatcho_James-CV.pdf" id="downloadCv" class="cv-btn">Download my CV</a>
-        </div>
-
-        <div class="avatar">
-            <video id="profileVideo" playsinline muted>
-                <source src="picture/vid.mp4" type="video/mp4">
-                Your browser does not support video.
-            </video>
-        </div>
-    </div>
-</section>`
-
-<section class="about" id="about">
-
-    <div class="about-content fade-in-element">
-
-        <h2>Profile Summary</h2>
-
-        <p>
-            An Information Technology enthusiast with strong academic performance and hands-on
-            experience in web development and AI-based systems.
-
-            Skilled in developing user-centered applications using modern technologies,
-            and eager to continuously learn and apply innovative IT solutions
-            in real-world environments.
-        </p>
-
-        <h3 class="skills-title">Skills</h3>
-
-        <div class="skills-grid">
-
-            <img src="skills/html.png" alt="">
-            <img src="skills/css.png" alt="">
-            <img src="skills/js.jpg" alt="">
-            <img src="skills/python.png" alt="">
-            <img src="skills/java.png" alt="">
-            <img src="skills/laravel.png" alt="">
-            <img src="skills/php.png" alt="">
-            <img src="skills/wordpress.png" alt="">
-            <img src="skills/sql.png" alt="">
-            <img src="skills/office.png" alt="">
-            <img src="skills/flutter.png" alt="">
-            <img src="skills/elementor.png" alt="">
-            <img src="skills/figma.png" alt="">
-            <img src="skills/flask.png" alt="">
-            <img src="skills/cisco.jpg" alt="">
-            <img src="skills/canva.png" alt="">
-            <img class="center-logo" src="skills/arduino.png" alt="">
-        </div>
-
-    </div>
-
-</section>
-
-<section class="project -content fade-in-element" id="project">
-    <h2 class="project-title fade-in-element">My Projects</h2>
-
-    <div class="projects-grid">
-
-        <div class="project-card">
-            <button class="project-btn prev">&#10094;</button>
-
-            <div class="project-slider">
-                <div class="project-slides active"><img src="projects/menu/m1.png"></div>
-                <div class="project-slides"><img src="projects/menu/m2.png"></div>
-                <div class="project-slides"><img src="projects/menu/m3.png"></div>
-                <div class="project-slides"><img src="projects/menu/m4.png"></div>
-                <div class="project-slides"><img src="projects/menu/m5.png"></div>
-            </div>
-
-            <button class="project-btn next">&#10095;</button>
-
-            <h3>Menu Recipe Item</h3>
-
-            <div class="project-options">
-                <button class="popup-btn"
-                data-title="Menu Recipe Item"
-                data-content="
-                <p>A food recipe web application with interactive menu browsing and responsive design.</p>
-                
-                <p><strong>Role:</strong> Full-stack Developer .<br> <strong>Tech:</strong> HTML, CSS, JavaScript, Php, MySQL.</p>
-                ">
-                Details
-                </button>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <button class="project-btn prev">&#10094;</button>
-
-            <div class="project-slider">
-                <div class="project-slides active"><img src="projects/skintone/s1.png"></div>
-                <div class="project-slides"><img src="projects/skintone/s2.png"></div>
-                <div class="project-slides"><img src="projects/skintone/s3.png"></div>
-                <div class="project-slides"><img src="projects/skintone/s4.png"></div>
-            </div>
-
-            <button class="project-btn next">&#10095;</button>
-
-            <h3>SkinTone Recognition</h3>
-
-            <div class="project-options">
-                <button class="popup-btn"
-                data-title="SkinTone Recognition"
-                data-content="
-                <p>Designed and developed a full-stack web application that generates adaptive color recommendation based on facial skin tone.</p>
-                
-                <p><strong>Role:</strong> Full-stack Developer .<br> <strong>Tech:</strong> HTML, CSS, JavaScript, Python, Flask Framework, MySQL.</p>
-                            
-                <p><strong>Publication:</strong> 
-                <a href='https://www.researchgate.net/publication/381320787' target='_blank'>
-                AI-Enhanced Facial Skin Tone-Adaptive Color Generator</p>
-                ">
-                Details
-                </button>
-
-                <a href="https://www.researchgate.net/publication/381320787" 
-                    target="blank" 
-                    class="popup-lng">
-                    Publication
-                </a>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <button class="project-btn prev">&#10094;</button>
-
-            <div class="project-slider">
-                <div class="project-slides active"><img src="projects/tutormatching/t1.jpg"></div>
-                <div class="project-slides"><img src="projects/tutormatching/t2.jpg"></div>
-                <div class="project-slides"><img src="projects/tutormatching/t3.jpg"></div>
-                <div class="project-slides"><img src="projects/tutormatching/t4.jpg"></div>
-            </div>
-
-            <button class="project-btn next">&#10095;</button>
-
-            <h3>Smart Tutoring</h3>
-
-            <div class="project-options">
-                <button class="popup-btn"
-                data-title="Smart Tutoring"
-                data-content="
-                <p>A tutor-student matching platform for efficient academic assistance.</p>
-                
-                <p><strong>Role:</strong> Full-stack Developer .<br> <strong>Tech:</strong> HTML, CSS, JavaScript, Python, Flask Framework, MySQL.</p>
-                            
-                <p><strong>Publication:</strong> 
-                <a href='https://ieeexplore.ieee.org/document/10927932' target='_blank'>
-                Smart Tutoring: Subject Assessor with Targeted Tutor Matching and Real-Time Emotion Engagement Analysis
-                </a>
-                </p>
-                ">
-                Details
-                </button>
-
-                <a href="https://ieeexplore.ieee.org/document/10927932" 
-                    target="blank" 
-                    class="popup-lng">
-                    Publication
-                </a>
-            </div>
-        </div>
-
-    </div>
-</section>
-
-<section class="certifications -content fade-in-element" id="certifications">
-
-    <h2 class="cert-title">Certifications</h2>
-
-    <div class="carousel-container">
-
-        <button class="arrow left">&#10094;</button>
-
-        <div class="carousel">
-
-            <div class="cert-item">
-                <img src="certificate/c1.png">
-
-                <div class="cert-info">
-                    <h3>ICCA 2024</h3>
-                    <p>International Conference on Computer and Applications</p>
-                </div>
-            </div>
-
-            <div class="cert-item">
-                <img src="certificate/c2.png">
-
-                <div class="cert-info">
-                    <h3>Introduction to Cybersecurity</h3>
-                    <p>Verified by Cisco Networking Academy</p>
-                </div>
-            </div>
-
-            <div class="cert-item">
-                <img src="certificate/c3.png">
-
-                <div class="cert-info">
-                    <h3>Introduction to AI</h3>
-                    <p>Verified by AWS Training & Certification</p>
-                </div>
-            </div>
-
-            <div class="cert-item">
-                <img src="certificate/c1.jpg">
-
-                <div class="cert-info">
-                    <h3>Magna Cum Laude</h3>
-                    <p>Pamantasan ng Lungsod ng Maynila</p>
-                </div>
-            </div>
-
-        </div>
-
-        <button class="arrow right">&#10095;</button>
-
-    </div>
-
-</section>
-
-<section class="contact-section" id="contact">
-
-    <div class="contact-box fade-in-element">
-
-        <h2>Contact Me</h2>
-
-        <div class="contact-info">
-
-            <div class="contact-item">
-                <div class="contact-icon">✉</div>
-
-                <div class="contact-text">
-                    <span>EMAIL</span>
-                    <p>jamestiatcho@gmail.com</p>
-                </div>
-            </div>
-
-            <div class="contact-item">
-                <div class="contact-icon">⌘</div>
-
-                <div class="contact-text">
-                    <span>GITHUB</span>
-
-                    <a href="https://github.com/JamesTiatcho" target="_blank">
-                        github.com/JamesTiatcho
-                    </a>
-                </div>
-            </div>
-
-            <div class="contact-item">
-                <div class="contact-icon">in</div>
-
-                <div class="contact-text">
-                    <span>LINKEDIN</span>
-
-                    <a href="https://linkedin.com/in/james-tiatcho" target="_blank">
-                        linkedin.com/in/james-tiatcho
-                    </a>
-                </div>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<div id="cvModal" class="modal">
-  <div class="modal-content">
-    <span class="close">&times;</span>
-    <h2>Download CV</h2>
-    <p>Do you want to download my CV?</p>
-    <a href="Tiatcho_James-CV.pdf" download class="cv-btn">Yes, Download</a>
+<!-- CINEMATIC LOADING SCREEN -->
+<div id="preloader" class="preloader" role="status" aria-label="Loading portfolio">
+  <div class="loader-ring"></div>
+  <div class="loader-content">
+    <b>&lt;JT/&gt;</b>
+    <strong>JAMES <span>TIATCHO</span></strong>
+    <p>DEVELOPER PORTFOLIO</p>
+    <div class="loader-line"><i></i></div>
+    <small>INITIALIZING EXPERIENCE</small>
   </div>
 </div>
 
-<div id="projectModal" class="project-modal">
-    <div class="project-modal-content">
-        <span class="close-project">&times;</span>
+<!-- BACKGROUND -->
+<canvas id="particles" aria-hidden="true"></canvas>
+<div id="mouseGlow" aria-hidden="true"></div>
+<div id="scrollProgress" aria-hidden="true"></div>
+
+<!-- NAVIGATION -->
+<header class="site-header">
+  <nav class="navbar container" aria-label="Main navigation">
+
+    <a href="#home" class="logo">
+      <span>&lt;/&gt;</span> James <em>Tiatcho</em>
+    </a>
+
+    <button id="menuToggle" class="menu-toggle"
+      aria-label="Toggle menu"
+      aria-controls="navLinks"
+      aria-expanded="false">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home" class="active">HOME</a>
+      <a href="#experience">EXPERIENCE</a>
+      <a href="#projects">PROJECTS</a>
+      <a href="#skills">SKILLS</a>
+      <a href="#journey">JOURNEY</a>
+      <a href="#certifications">CERTIFICATES</a>
+      <a href="#about">ABOUT</a>
+      <a href="#contact">CONTACT</a>
+    </div>
+
+  </nav>
+</header>
+
+<main>
+
+<!-- ========================================
+     HERO
+======================================== -->
+<section class="hero container" id="home">
+
+  <div class="hero-copy reveal">
+
+    <div class="eyebrow">
+      <i></i>
+      IT DEVELOPER OFFICER · ERPNext · PYTHON
+    </div>
+
+    <p class="greeting">Hi, I'm James,</p>
+
+    <h1>
+        I’M A <span>SOFTWARE</span>
+        DEVELOPER<span class="gold">.</span>
+    </h1>
+
+    <div class="typing-line">
+      I create <span id="typingText">ERP solutions</span>
+      <i aria-hidden="true"></i>
+    </div>
+
+    <p class="hero-description">
+      An <strong>IT Developer Officer at MCWilson Corporation.</strong>,
+      Focused on ERPNext, Frappe, Python automation,
+      inventory systems and API integrations.
+      <strong>Magna Cum Laude</strong> BSIT graduate.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="James_Tiatcho_CV.pdf"
+         download class="btn btn-gold">
+        ↓ Download My CV
+      </a>
+
+      <a href="#experience" class="btn btn-outline">
+        Explore My Work ↗
+      </a>
+    </div>
+
+    <div class="hero-stats">
+
+      <div>
+        <strong>OFFICER</strong>
+        <small>Current Position</small>
+      </div>
+
+      <div>
+        <strong>ERPNext</strong>
+        <small>Business Systems</small>
+      </div>
+
+      <div>
+        <strong>Python</strong>
+        <small>Automation</small>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 3D PROFILE VIDEO -->
+  <div class="hero-visual reveal">
+
+    <div class="hero-glow"></div>
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
+
+    <div class="floating-code" aria-hidden="true">
+      <b>&lt;/&gt;</b>
+      <i></i><i></i><i></i>
+    </div>
+
+    <div class="profile-scene" id="profileScene"
+      role="button" tabindex="0"
+      aria-label="Play or pause profile video">
+
+      <div class="profile-3d" id="profile3D">
+
+        <div class="profile-window">
+
+          <div class="window-bar" aria-hidden="true">
+            <div class="window-dots">
+              <i></i><i></i><i></i>
+            </div>
+            <span>&lt;/&gt;</span>
+          </div>
+
+          <video id="profileVideo" muted playsinline
+            preload="auto" poster="picture/profile.jpg">
+            <source src="picture/vid.mp4" type="video/mp4">
+          </video>
+
+          <div id="videoError" class="video-error" hidden>
+            <strong>JT</strong>
+            <p>Check picture/vid.mp4</p>
+          </div>
+
+          <div class="video-shine"></div>
+        </div>
+
+        <div class="profile-base"></div>
+      </div>
+
+      <p class="profile-hint">
+        Hover to play · Tap on mobile
+      </p>
+
+    </div>
+
+    <div class="floating-user" aria-hidden="true">
+      <span>✦</span>
+      <div>
+        <strong>IT Developer Officer</strong>
+        <small>Python · Frappe</small>
+      </div>
+    </div>
+
+    <div class="floor-glow"></div>
+  </div>
+
+</section>
+
+<!-- ========================================
+     PROFESSIONAL EXPERIENCE
+======================================== -->
+<section class="section experience-section" id="experience">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <p class="section-label">01 / PROFESSIONAL EXPERIENCE</p>
+      <h2>Real-world <span>Development</span></h2>
+      <p>
+        My professional growth and experience
+        developing business systems.
+      </p>
+    </div>
+
+    <div class="experience-grid">
+
+      <!-- SAME COMPANY / PROMOTION -->
+      <article class="experience-feature glass-card reveal">
+
+        <div class="exp-head">
+
+          <div>
+            <span class="eyetag">CURRENT EMPLOYMENT</span>
+            <h3>MCWilson Corporation</h3>
+            <p>Quezon City, Philippines</p>
+          </div>
+
+          <span class="promotion-badge">
+            ★ PROMOTED
+          </span>
+
+        </div>
+
+        <!-- TWO ROLES, ONE COMPANY -->
+        <div class="promotion-history">
+
+          <div class="promotion-role current">
+            <span class="promotion-indicator">★</span>
+
+            <div>
+              <strong>IT Developer Officer</strong>
+              <small>August 2026 – Present</small>
+            </div>
+
+            <span class="current-label">CURRENT</span>
+          </div>
+
+          <div class="promotion-connector"></div>
+
+          <div class="promotion-role previous">
+            <span class="promotion-indicator">⚙</span>
+
+            <div>
+              <strong>IT Developer Specialist</strong>
+              <small>February 2026 – July 2026</small>
+            </div>
+          </div>
+
+        </div>
+
+        <p class="experience-overview">
+          Started as an IT Developer Specialist
+          in February 2026 and was promoted to
+          <strong>IT Developer Officer in August 2026</strong>,
+          continuing ERPNext, Frappe and Python
+          development for the same company.
+        </p>
+
+        <div class="responsibility-grid">
+
+          <div>
+            <span>⚙</span>
+            <b>ERPNext &amp; Frappe</b>
+            <p>
+              Custom DocTypes, workflows, reports,
+              dashboards, print formats and modules.
+            </p>
+          </div>
+
+          <div>
+            <span>▣</span>
+            <b>Inventory &amp; Operations</b>
+            <p>
+              Warehouse, purchasing, material requests,
+              commissary, production, accounting
+              and cost control workflows.
+            </p>
+          </div>
+
+          <div>
+            <span>⇄</span>
+            <b>POS &amp; API Integrations</b>
+            <p>
+              Integrations connecting store operations,
+              internal applications and ERP records.
+            </p>
+          </div>
+
+          <div>
+            <span>⌘</span>
+            <b>Python Automation</b>
+            <p>
+              Business process automation,
+              internal scripts and operational improvements.
+            </p>
+          </div>
+
+          <div>
+            <span>▥</span>
+            <b>Asset &amp; Barcode Systems</b>
+            <p>
+              Asset monitoring, barcode-based
+              tracking and record management.
+            </p>
+          </div>
+
+          <div>
+            <span>✦</span>
+            <b>AI-Powered ERP Assistant</b>
+            <p>
+              Currently developing an AI assistant
+              for sales, inventory, expense and
+              operational data queries.
+            </p>
+          </div>
+
+          <div>
+            <span>◈</span>
+            <b>Production Support</b>
+            <p>
+              Troubleshooting ERP issues,
+              fixing bugs and administering
+              business system access.
+            </p>
+          </div>
+
+          <div>
+            <span>🌐</span>
+            <b>Web &amp; Documentation</b>
+            <p>
+              WordPress company store pages,
+              system documentation and module turnover.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="tech-stack">
+          <span>ERPNext</span>
+          <span>Frappe Framework</span>
+          <span>Python</span>
+          <span>REST APIs</span>
+          <span>POS Integration</span>
+          <span>Automation</span>
+          <span>Inventory Systems</span>
+        </div>
+
+      </article>
+
+      <!-- OJT -->
+      <article class="experience-side glass-card reveal">
+
+        <span class="eyetag">INTERNSHIP EXPERIENCE</span>
+
+        <h3>On-the-Job Trainee</h3>
+
+        <p class="workplace">
+          Philippine Christian University<br>
+          Malate, Manila
+        </p>
+
+        <span class="date-pill">
+          February 2025 – May 2025
+        </span>
+
+        <p>
+          Collaborated on the development of
+          the university's e-learning website,
+          contributing to a more user-friendly
+          online education experience.
+        </p>
+
+        <div class="tech-stack">
+          <span>Web Development</span>
+          <span>E-Learning</span>
+          <span>Collaboration</span>
+        </div>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+     FEATURED PROJECTS
+======================================== -->
+<section class="section projects-section" id="projects">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <p class="section-label">02 / FEATURED PROJECTS</p>
+      <h2>Selected <span>Projects</span></h2>
+      <p>
+        Web applications and research projects.
+        Click Explore to view the fullscreen gallery.
+      </p>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- MENU RECIPE -->
+      <article class="project-card glass-card tilt-card reveal"
+        data-project="menu">
+
+        <div class="project-image">
+
+          <div class="slides">
+            <img src="projects/menu/m1.png" class="active" alt="Menu Recipe 1">
+            <img src="projects/menu/m2.png" alt="Menu Recipe 2">
+            <img src="projects/menu/m3.png" alt="Menu Recipe 3">
+            <img src="projects/menu/m4.png" alt="Menu Recipe 4">
+            <img src="projects/menu/m5.png" alt="Menu Recipe 5">
+          </div>
+
+          <div class="image-fallback">
+            🍽 <span>MENU RECIPE ITEM</span>
+          </div>
+
+          <button class="slide-arrow prev"
+            aria-label="Previous image">❮</button>
+
+          <button class="slide-arrow next"
+            aria-label="Next image">❯</button>
+
+        </div>
+
+        <div class="project-details">
+
+          <span class="project-label">WEB APPLICATION</span>
+          <h3>Menu Recipe Item</h3>
+
+          <p>
+            Interactive recipe and menu browsing
+            web application with a responsive layout.
+          </p>
+
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>PHP</span>
+            <span>MySQL</span>
+          </div>
+
+          <button class="btn btn-gold open-project"
+            data-project="menu">
+            Explore Project ↗
+          </button>
+
+        </div>
+      </article>
+
+      <!-- SKINTONE -->
+      <article class="project-card glass-card tilt-card reveal"
+        data-project="skintone">
+
+        <div class="project-image">
+
+          <div class="slides">
+            <img src="projects/skintone/s1.png" class="active" alt="SkinTone 1">
+            <img src="projects/skintone/s2.png" alt="SkinTone 2">
+            <img src="projects/skintone/s3.png" alt="SkinTone 3">
+            <img src="projects/skintone/s4.png" alt="SkinTone 4">
+          </div>
+
+          <div class="image-fallback">
+            ◈ <span>SKINTONE RECOGNITION</span>
+          </div>
+
+          <button class="slide-arrow prev"
+            aria-label="Previous image">❮</button>
+
+          <button class="slide-arrow next"
+            aria-label="Next image">❯</button>
+
+        </div>
+
+        <div class="project-details">
+
+          <span class="project-label">AI + FLASK</span>
+          <h3>SkinTone Recognition</h3>
+
+          <p>
+            Facial skin tone analysis with
+            adaptive clothing color recommendations.
+          </p>
+
+          <div class="tech-stack">
+            <span>Python</span>
+            <span>Flask</span>
+            <span>JavaScript</span>
+            <span>Image Processing</span>
+          </div>
+
+          <button class="btn btn-gold open-project"
+            data-project="skintone">
+            Explore Project ↗
+          </button>
+
+        </div>
+      </article>
+
+      <!-- SMART TUTORING -->
+      <article class="project-card glass-card tilt-card reveal"
+        data-project="tutoring">
+
+        <div class="project-image">
+
+          <div class="slides">
+            <img src="projects/tutormatching/t1.jpg" class="active" alt="Smart Tutoring 1">
+            <img src="projects/tutormatching/t2.jpg" alt="Smart Tutoring 2">
+            <img src="projects/tutormatching/t3.jpg" alt="Smart Tutoring 3">
+            <img src="projects/tutormatching/t4.jpg" alt="Smart Tutoring 4">
+          </div>
+
+          <div class="image-fallback">
+            🎓 <span>SMART TUTORING</span>
+          </div>
+
+          <button class="slide-arrow prev"
+            aria-label="Previous image">❮</button>
+
+          <button class="slide-arrow next"
+            aria-label="Next image">❯</button>
+
+        </div>
+
+        <div class="project-details">
+
+          <span class="project-label">EDTECH + RESEARCH</span>
+          <h3>Smart Tutoring</h3>
+
+          <p>
+            Subject assessment, targeted tutor matching
+            and real-time emotion engagement analysis.
+          </p>
+
+          <div class="tech-stack">
+            <span>Python</span>
+            <span>Flask</span>
+            <span>SQL</span>
+            <span>SCRUM</span>
+          </div>
+
+          <div class="project-actions">
+
+            <button class="btn btn-gold open-project"
+              data-project="tutoring">
+              Explore Project ↗
+            </button>
+
+            <a href="https://ieeexplore.ieee.org/document/10927932"
+              target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline">
+              IEEE Paper ↗
+            </a>
+
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+     PROFESSIONAL PROFILE + SKILLS
+======================================== -->
+<section class="section skills-section" id="skills">
+  <div class="container">
+
+    <div class="profile-summary reveal">
+      <p class="section-label">03 / PROFILE SUMMARY</p>
+
+      <h2>Professional <span>Profile</span></h2>
+
+      <p>
+        IT Developer Officer specializing in ERPNext,
+        Frappe Framework and Python development.
+        Experienced in inventory systems, business process
+        automation, POS/API integrations, ERP reporting,
+        troubleshooting and internal technical support.
+        Promoted from IT Developer Specialist at
+        MCWilson Corporation in August 2026.
+      </p>
+    </div>
+
+    <div class="section-heading reveal">
+      <p class="section-label">TECHNOLOGIES &amp; TOOLS</p>
+
+      <h2>Technical <span>Skills</span></h2>
+
+      <p>
+        Programming languages, frameworks,
+        platforms and tools I work with.
+      </p>
+    </div>
+
+    <!-- SPECIALIZATIONS -->
+    <div class="specialty-grid">
+
+      <div class="specialty-card glass-card tilt-card reveal">
+        <span>⚙</span>
+        <h3>ERPNext &amp; Frappe</h3>
+        <p>
+          Custom DocTypes, workflows, reports,
+          dashboards, print formats and ERP modules.
+        </p>
+      </div>
+
+      <div class="specialty-card glass-card tilt-card reveal">
+        <span>⌘</span>
+        <h3>Python &amp; Automation</h3>
+        <p>
+          Business workflows, automation scripts,
+          operational support and troubleshooting.
+        </p>
+      </div>
+
+      <div class="specialty-card glass-card tilt-card reveal">
+        <span>⇄</span>
+        <h3>Integrations &amp; APIs</h3>
+        <p>
+          REST APIs, POS integrations,
+          system connections and data workflows.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- ORIGINAL 17 SKILLS -->
+    <div class="skills-logo-grid">
+
+      <div class="skill-logo-card reveal">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5">
+        <span>HTML5</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3">
+        <span>CSS3</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript">
+        <span>JavaScript</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python">
+        <span>Python</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java">
+        <span>Java</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel">
+        <span>Laravel</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP">
+        <span>PHP</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-plain.svg" alt="WordPress">
+        <span>WordPress</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL">
+        <span>MySQL</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <div class="skill-letter office-logo">O</div>
+        <span>MS Office</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt="Flutter">
+        <span>Flutter</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <div class="skill-letter elementor-logo">E</div>
+        <span>Elementor</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma">
+        <span>Figma</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" alt="Flask">
+        <span>Flask</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <div class="skill-letter cisco-logo">CISCO</div>
+        <span>Cisco</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <div class="skill-letter canva-logo">Canva</div>
+        <span>Canva</span>
+      </div>
+
+      <div class="skill-logo-card reveal">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" alt="Arduino">
+        <span>Arduino</span>
+      </div>
+
+    </div>
+
+    <!-- EXTRA TECHNICAL SKILLS -->
+    <div class="additional-skills reveal">
+
+      <h3>Additional Technical Skills</h3>
+
+      <div class="tech-stack">
+        <span>ERPNext</span>
+        <span>Frappe Framework</span>
+        <span>SQL</span>
+        <span>REST APIs</span>
+        <span>POS Integration</span>
+        <span>Automation Scripts</span>
+        <span>Custom DocTypes</span>
+        <span>ERP Reports</span>
+        <span>Dashboards</span>
+        <span>Print Formats</span>
+        <span>Basic Linux</span>
+        <span>ERP Support</span>
+        <span>Barcode Systems</span>
+        <span>Arduino IDE</span>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ========================================
+     CAREER & EDUCATION TIMELINE
+======================================== -->
+<section class="section journey-section" id="journey">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <p class="section-label">04 / CAREER &amp; EDUCATION</p>
+
+      <h2>My <span>Journey</span></h2>
+
+      <p>
+        From academic achievements to professional
+        development and career progression.
+      </p>
+    </div>
+
+    <div class="timeline">
+
+      <!-- PROMOTION -->
+      <article class="timeline-item reveal">
+
+        <div class="timeline-dot">★</div>
+
+        <div class="timeline-card glass-card">
+
+          <span class="timeline-label">
+            AUGUST 2026 – PRESENT · QUEZON CITY
+          </span>
+
+          <h3>IT Developer Officer</h3>
+          <h4>MCWilson Corporation</h4>
+
+          <span class="promotion-badge timeline-promotion">
+            ★ PROMOTED
+          </span>
+
+          <p>
+            Promoted from IT Developer Specialist,
+            continuing ERPNext and Frappe-based
+            business system development,
+            Python automation, POS/API integrations,
+            reporting and operational support.
+          </p>
+
+          <div class="timeline-tags">
+            <span>ERPNext</span>
+            <span>Frappe</span>
+            <span>Python</span>
+            <span>Business Systems</span>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- ORIGINAL POSITION -->
+      <article class="timeline-item reveal">
+
+        <div class="timeline-dot">⚙</div>
+
+        <div class="timeline-card glass-card">
+
+          <span class="timeline-label">
+            FEBRUARY 2026 – JULY 2026 · QUEZON CITY
+          </span>
+
+          <h3>IT Developer Specialist</h3>
+          <h4>MCWilson Corporation</h4>
+
+          <p>
+            Developed and customized ERPNext modules,
+            custom DocTypes, workflows, reports,
+            dashboards, print formats and automation
+            scripts. Supported inventory, warehousing,
+            purchasing, commissary operations,
+            ERP troubleshooting and business processes.
+          </p>
+
+          <div class="timeline-tags">
+            <span>ERP Customization</span>
+            <span>Python</span>
+            <span>Inventory Systems</span>
+            <span>Automation</span>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- OJT -->
+      <article class="timeline-item reveal">
+
+        <div class="timeline-dot">⌘</div>
+
+        <div class="timeline-card glass-card">
+
+          <span class="timeline-label">
+            FEBRUARY 2025 – MAY 2025 · MALATE, MANILA
+          </span>
+
+          <h3>On-the-Job Trainee</h3>
+          <h4>Philippine Christian University</h4>
+
+          <p>
+            Collaborated on the university's
+            e-learning website to contribute
+            to a user-friendly online
+            education experience.
+          </p>
+
+          <div class="timeline-tags">
+            <span>E-Learning</span>
+            <span>Web Development</span>
+            <span>Collaboration</span>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- COLLEGE -->
+      <article class="timeline-item reveal">
+
+        <div class="timeline-dot">🎓</div>
+
+        <div class="timeline-card glass-card">
+
+          <span class="timeline-label">
+            2021 – 2025 · INTRAMUROS, MANILA
+          </span>
+
+          <h3>Bachelor of Science in Information Technology</h3>
+          <h4>Pamantasan ng Lungsod ng Maynila</h4>
+
+          <p>
+            Graduated Magna Cum Laude,
+            consistent Dean's Lister,
+            and presenter at the 2024
+            International Conference on
+            Computer and Application (ICCA).
+          </p>
+
+          <div class="timeline-tags">
+            <span>Magna Cum Laude</span>
+            <span>Dean's Lister</span>
+            <span>ICCA 2024</span>
+          </div>
+
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+     CERTIFICATES & RESEARCH
+======================================== -->
+<section class="section certifications-section" id="certifications">
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <p class="section-label">
+        05 / CERTIFICATIONS &amp; RESEARCH
+      </p>
+
+      <h2>Achievements &amp; <span>Research</span></h2>
+
+      <p>
+        My academic achievements, certifications
+        and research publication.
+      </p>
+
+    </div>
+
+    <div class="cert-grid">
+
+      <article class="cert-card glass-card tilt-card reveal">
+        <div class="cert-icon">🏆</div>
+        <img src="certificate/c1.png" alt="ICCA 2024">
+        <h3>ICCA 2024</h3>
+        <p>Conference Presenter</p>
+        <span class="cert-tag">ACADEMIC</span>
+      </article>
+
+      <article class="cert-card glass-card tilt-card reveal">
+        <div class="cert-icon">⬡</div>
+        <img src="certificate/c2.png" alt="Cybersecurity">
+        <h3>Introduction to Cybersecurity</h3>
+        <p>Cisco Networking Academy</p>
+        <span class="cert-tag">LEARNING</span>
+      </article>
+
+      <article class="cert-card glass-card tilt-card reveal">
+        <div class="cert-icon">✦</div>
+        <img src="certificate/c3.png" alt="Introduction to AI">
+        <h3>Introduction to AI</h3>
+        <p>AWS Training &amp; Certification</p>
+        <span class="cert-tag">LEARNING</span>
+      </article>
+
+      <article class="cert-card glass-card tilt-card reveal">
+        <div class="cert-icon">🎓</div>
+        <img src="certificate/c1.jpg" alt="Magna Cum Laude">
+        <h3>Magna Cum Laude</h3>
+        <p>PLM · Consistent Dean's Lister</p>
+        <span class="cert-tag">ACADEMIC</span>
+      </article>
+
+    </div>
+
+    <!-- IEEE PUBLICATION -->
+    <div class="publication-card glass-card reveal">
+
+      <div>
+        <p class="section-label">IEEE XPLORE · 2024</p>
+
+        <h3>
+          Smart Tutoring: Subject Assessor with
+          Targeted Tutor Matching and Real-Time
+          Emotion Engagement Analysis
+        </h3>
+
+        <p>
+          Flores, N., Legaste, M., &amp; Tiatcho, J. (2024)
+        </p>
+      </div>
+
+      <a href="https://ieeexplore.ieee.org/document/10927932"
+        target="_blank" rel="noopener noreferrer"
+        class="btn btn-gold">
+        Read Publication ↗
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ========================================
+     ABOUT
+======================================== -->
+<section class="section about-section" id="about">
+  <div class="container about-grid">
+
+    <div class="about-visual reveal">
+      <div class="about-glow"></div>
+
+      <div class="about-float">
+        <div class="code-object tilt-card">
+          <span>&lt;/&gt;</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-copy reveal">
+
+      <p class="section-label">06 / ABOUT ME</p>
+
+      <h2>About <span>Me</span></h2>
+
+      <p>
+        I'm James O. Tiatcho, an Information Technology
+        graduate and currently an IT Developer Officer
+        at MCWilson Corporation.
+      </p>
+
+      <p>
+        I began as an IT Developer Specialist in
+        February 2026 and was promoted in August 2026.
+        My work includes ERPNext customization,
+        Frappe development, automation,
+        integrations and internal system support.
+      </p>
+
+      <p>
+        I'm passionate about using technology to
+        simplify complex processes, improve business
+        operations and create useful solutions.
+      </p>
+
+      <a href="#contact" class="about-link">
+        Let's Connect ↗
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ========================================
+     CONTACT
+======================================== -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <p class="section-label">07 / CONTACT</p>
+
+      <h2>Let's <span>Connect</span></h2>
+
+      <p>
+        Reach out for software development,
+        ERPNext, Frappe and Python opportunities.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+
+      <a href="mailto:jamestiatcho@gmail.com"
+        class="contact-card glass-card tilt-card reveal">
+
+        <span class="contact-icon">✉</span>
+
+        <div>
+          <h3>Email</h3>
+          <p>jamestiatcho@gmail.com</p>
+        </div>
+
+        <span class="contact-arrow">↗</span>
+      </a>
+
+      <a href="https://github.com/JamesTiatcho"
+        target="_blank" rel="noopener noreferrer"
+        class="contact-card glass-card tilt-card reveal">
+
+        <span class="contact-icon">⌘</span>
+
+        <div>
+          <h3>GitHub</h3>
+          <p>github.com/JamesTiatcho</p>
+        </div>
+
+        <span class="contact-arrow">↗</span>
+      </a>
+
+      <a href="https://www.linkedin.com/in/james-tiatcho-00aa8a3aa"
+        target="_blank" rel="noopener noreferrer"
+        class="contact-card glass-card tilt-card reveal">
+
+        <span class="contact-icon">in</span>
+
+        <div>
+          <h3>LinkedIn</h3>
+          <p>James Tiatcho</p>
+        </div>
+
+        <span class="contact-arrow">↗</span>
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+
+    <p>
+      © <span id="year"></span> James Tiatcho.
+      All Rights Reserved.
+    </p>
+
+    <a href="#home">Back to Top ↑</a>
+  </div>
+</footer>
+
+<!-- ========================================
+     FULLSCREEN PROJECT MODAL
+======================================== -->
+<div class="project-modal" id="projectModal"
+  role="dialog" aria-modal="true"
+  aria-hidden="true" aria-labelledby="modalTitle">
+
+  <div class="modal-shell">
+
+    <div class="modal-header">
+      <strong>&lt;/&gt; PROJECT SHOWCASE</strong>
+
+      <button id="closeModal" class="modal-close"
+        aria-label="Close project showcase">
+        ✕ CLOSE
+      </button>
+    </div>
+
+    <div class="modal-layout">
+
+      <div class="modal-gallery">
+
+        <div class="gallery-stage">
+
+          <button id="galleryPrev" class="gallery-arrow"
+            aria-label="Previous screenshot">❮</button>
+
+          <img id="galleryImage" alt="Project screenshot">
+
+          <div id="galleryFallback"
+            class="gallery-fallback" hidden>
+            Image unavailable. Check the project image path.
+          </div>
+
+          <button id="galleryNext" class="gallery-arrow"
+            aria-label="Next screenshot">❯</button>
+
+        </div>
+
+        <div class="gallery-bottom">
+          <span id="galleryCounter">01 / 01</span>
+
+          <div id="galleryThumbnails"
+            class="gallery-thumbnails"></div>
+        </div>
+
+      </div>
+
+      <div class="modal-info">
+
+        <p class="section-label">FEATURED PROJECT</p>
 
         <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
 
-        <div id="modalText"></div>
+        <h4>MY ROLE</h4>
+        <p id="modalRole"></p>
+
+        <h4>TECHNOLOGIES</h4>
+        <div class="tech-stack" id="modalTech"></div>
+
+        <a id="modalPublication"
+          target="_blank" rel="noopener noreferrer"
+          class="btn btn-gold" hidden>
+          View Publication ↗
+        </a>
+
+      </div>
     </div>
+  </div>
 </div>
 
+<!-- ========================================
+     ALL JAVASCRIPT
+======================================== -->
 <script>
-document.getElementById('downloadCv').addEventListener('click', function(e) {
-    e.preventDefault();
-    document.getElementById('cvModal').style.display = 'flex';
-});
+document.addEventListener("DOMContentLoaded", () => {
+  "use strict";
 
-document.querySelector('.close').addEventListener('click', function() {
-    document.getElementById('cvModal').style.display = 'none';
-});
+  const $ = selector => document.querySelector(selector);
+  const $$ = selector => [...document.querySelectorAll(selector)];
 
-window.addEventListener('click', function(e) {
-    if(e.target == document.getElementById('cvModal')){
-        document.getElementById('cvModal').style.display = 'none';
+  const reduce = matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  const fine = matchMedia(
+    "(hover: hover) and (pointer: fine)"
+  ).matches;
+
+  // FOOTER YEAR
+  $("#year").textContent = new Date().getFullYear();
+
+  // CINEMATIC LOADER
+  const loader = $("#preloader");
+  let loaderHidden = false;
+
+  function hideLoader() {
+    if (loaderHidden) return;
+    loaderHidden = true;
+    loader.classList.add("loaded");
+
+    setTimeout(() => {
+      loader.hidden = true;
+    }, reduce ? 0 : 650);
+  }
+
+  if (reduce) {
+    hideLoader();
+  } else {
+    if (document.readyState === "complete") {
+      setTimeout(hideLoader, 900);
+    } else {
+      window.addEventListener("load", () => {
+        setTimeout(hideLoader, 900);
+      }, { once: true });
     }
-});
 
-const faders = document.querySelectorAll('.fade-in-element');
+    // Fallback for slow external assets
+    setTimeout(hideLoader, 2400);
+  }
 
-const appearOptions = {
-    threshold: 0.1,
-    rootMargin: "0px 0px -50px 0px"
-};
+  // MOBILE MENU
+  const navLinks = $("#navLinks");
+  const menuToggle = $("#menuToggle");
 
-const appearOnScroll = new IntersectionObserver(function(entries, observer){
-    entries.forEach(entry => {
-        if(!entry.isIntersecting){
-            return;
-        } else {
-            entry.target.classList.add('appear');
-            observer.unobserve(entry.target);
-        }
+  function closeMenu() {
+    navLinks.classList.remove("open");
+    menuToggle.textContent = "☰";
+    menuToggle.setAttribute("aria-expanded", "false");
+  }
+
+  menuToggle.addEventListener("click", () => {
+    const open = navLinks.classList.toggle("open");
+    menuToggle.textContent = open ? "✕" : "☰";
+    menuToggle.setAttribute("aria-expanded", String(open));
+  });
+
+  $$(".nav-links a").forEach(link => {
+    link.addEventListener("click", closeMenu);
+  });
+
+  // HERO TYPEWRITER
+  const words = [
+    "ERP solutions",
+    "Python automations",
+    "Frappe applications",
+    "business workflows",
+    "API integrations"
+  ];
+
+  const typingText = $("#typingText");
+
+  if (!reduce) {
+    let index = 0;
+    let length = words[0].length;
+    let deleting = true;
+
+    function type() {
+      const word = words[index];
+
+      length += deleting ? -1 : 1;
+
+      typingText.textContent = word.slice(
+        0, Math.max(0, length)
+      );
+
+      let delay = deleting ? 48 : 85;
+
+      if (!deleting && length >= word.length) {
+        deleting = true;
+        delay = 1600;
+      } else if (deleting && length <= 0) {
+        deleting = false;
+        index = (index + 1) % words.length;
+        delay = 350;
+      }
+
+      setTimeout(type, delay);
+    }
+
+    setTimeout(type, 1700);
+  }
+
+  // SCROLL REVEAL
+  const reveals = $$(".reveal");
+
+  if ("IntersectionObserver" in window && !reduce) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      });
+    }, {
+      threshold: 0.07
     });
-}, appearOptions);
 
-faders.forEach(fader => {
-    appearOnScroll.observe(fader);
-});
+    reveals.forEach(el => observer.observe(el));
+  } else {
+    reveals.forEach(el => el.classList.add("visible"));
+  }
 
-const video = document.getElementById("profileVideo");
+  // ACTIVE NAV + SCROLL PROGRESS
+  const sections = $$("main section[id]");
+  const navAnchors = $$('.nav-links a[href^="#"]');
 
-video.addEventListener("mouseenter", () => {
-    video.play();
-});
+  function updateScroll() {
+    const max =
+      document.documentElement.scrollHeight - innerHeight;
 
-video.addEventListener("mouseleave", () => {
+    $("#scrollProgress").style.width =
+      (max > 0 ? Math.min(100, scrollY / max * 100) : 0) + "%";
+
+    let current = "home";
+
+    sections.forEach(section => {
+      if (scrollY >= section.offsetTop - 165) {
+        current = section.id;
+      }
+    });
+
+    navAnchors.forEach(link => {
+      link.classList.toggle(
+        "active",
+        link.getAttribute("href") === "#" + current
+      );
+    });
+  }
+
+  let ticking = false;
+
+  addEventListener("scroll", () => {
+    if (ticking) return;
+
+    ticking = true;
+
+    requestAnimationFrame(() => {
+      updateScroll();
+      ticking = false;
+    });
+  }, { passive: true });
+
+  addEventListener("resize", updateScroll);
+  updateScroll();
+
+  // INTERACTIVE 3D CARDS
+  if (fine && !reduce) {
+    $$(".tilt-card, .skill-logo-card").forEach(card => {
+      const isSkill = card.classList.contains(
+        "skill-logo-card"
+      );
+
+      card.addEventListener("pointermove", event => {
+        const rect = card.getBoundingClientRect();
+
+        const x =
+          (event.clientX - rect.left) / rect.width - 0.5;
+
+        const y =
+          (event.clientY - rect.top) / rect.height - 0.5;
+
+        const strength = isSkill ? 13 : 9;
+
+        card.style.setProperty(
+          isSkill ? "--skill-rx" : "--rx",
+          (-y * strength) + "deg"
+        );
+
+        card.style.setProperty(
+          isSkill ? "--skill-ry" : "--ry",
+          (x * strength) + "deg"
+        );
+      });
+
+      card.addEventListener("pointerleave", () => {
+        card.style.setProperty(
+          isSkill ? "--skill-rx" : "--rx", "0deg"
+        );
+
+        card.style.setProperty(
+          isSkill ? "--skill-ry" : "--ry", "0deg"
+        );
+      });
+    });
+  }
+
+  // PROFILE VIDEO - HOVER TO PLAY
+  const scene = $("#profileScene");
+  const profile = $("#profile3D");
+  const video = $("#profileVideo");
+  const errorBox = $("#videoError");
+
+  let hovering = false;
+
+  video.muted = true;
+  video.pause();
+
+  function playVideo() {
+    const promise = video.play();
+
+    if (promise) {
+      promise.catch(() => {});
+    }
+  }
+
+  function resetVideo() {
+    hovering = false;
     video.pause();
-    video.currentTime = 0; // reset
-});
 
-video.addEventListener("touchstart", () => {
-    if(video.paused){
-        video.play();
-    }else{
-        video.pause();
+    if (video.readyState >= 1) {
+      try {
+        video.currentTime = 0;
+      } catch (error) {}
     }
-});
 
-document.querySelectorAll('.project-card').forEach(card => {
-    let slides = card.querySelectorAll('.project-slides');
-    let current = 0;
+    profile.classList.remove("profile-active");
+    profile.style.setProperty("--profile-rx", "0deg");
+    profile.style.setProperty("--profile-ry", "0deg");
+  }
 
-    const showSlide = (index) => {
-        slides.forEach(slide => slide.classList.remove('active'));
-        slides[index].classList.add('active');
-    };
+  function videoError() {
+    errorBox.hidden = false;
+  }
 
-    card.querySelector('.next').addEventListener('click', () => {
-        current = (current + 1) % slides.length;
-        showSlide(current);
+  video.addEventListener("error", videoError);
+
+  const videoSource = video.querySelector("source");
+
+  if (videoSource) {
+    videoSource.addEventListener("error", videoError);
+  }
+
+  video.addEventListener("loadeddata", () => {
+    errorBox.hidden = true;
+
+    if (!hovering) {
+      video.pause();
+    }
+  });
+
+  function toggleVideo() {
+    if (video.paused) {
+      hovering = true;
+      profile.classList.add("profile-active");
+      playVideo();
+    } else {
+      resetVideo();
+    }
+  }
+
+  if (fine) {
+    scene.addEventListener("pointerenter", () => {
+      hovering = true;
+      profile.classList.add("profile-active");
+      playVideo();
     });
 
-    card.querySelector('.prev').addEventListener('click', () => {
-        current = (current - 1 + slides.length) % slides.length;
-        showSlide(current);
+    scene.addEventListener("pointermove", event => {
+      if (reduce) return;
+
+      const rect = scene.getBoundingClientRect();
+
+      const x =
+        (event.clientX - rect.left) / rect.width - 0.5;
+
+      const y =
+        (event.clientY - rect.top) / rect.height - 0.5;
+
+      profile.style.setProperty(
+        "--profile-rx",
+        (-y * 13) + "deg"
+      );
+
+      profile.style.setProperty(
+        "--profile-ry",
+        (x * 19) + "deg"
+      );
     });
-});
-const projectModal = document.getElementById("projectModal");
-const modalTitle = document.getElementById("modalTitle");
-const modalText = document.getElementById("modalText");
 
-document.querySelectorAll(".popup-btn").forEach(button => {
-    button.onclick = function(){
-        modalTitle.textContent = this.dataset.title;
-        modalText.innerHTML = this.dataset.content;
-        projectModal.style.display = "flex";
-    };
-});
+    scene.addEventListener("pointerleave", resetVideo);
+  } else {
+    scene.addEventListener("click", toggleVideo);
+  }
 
-document.querySelector(".close-project").onclick = function(){
-    projectModal.style.display = "none";
-};
-
-window.onclick = function(e){
-    if(e.target == projectModal){
-        projectModal.style.display = "none";
+  scene.addEventListener("keydown", event => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      toggleVideo();
     }
-};
+  });
 
-const carousel = document.querySelector(".carousel");
-const items = document.querySelectorAll(".cert-item");
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) resetVideo();
+  });
 
-const total = items.length;
-const angle = 360 / total;
+  // PROJECT SLIDERS
+  const cards = $$(".project-card");
 
-items.forEach((item, i) => {
-    item.style.transform = `
-        rotateY(${i * angle}deg)
-        translateZ(300px)
-    `;
-});
+  cards.forEach(card => {
+    const images = [...card.querySelectorAll(".slides img")];
+    const fallback = card.querySelector(".image-fallback");
+    let index = 0;
 
-let currentRotation = 0;
+    function show() {
+      images.forEach((img, i) => {
+        img.classList.toggle("active", i === index);
+      });
 
-document.querySelector(".right").addEventListener("click", () => {
-    currentRotation -= angle;
+      const img = images[index];
 
-    carousel.style.transform = `
-        rotateY(${currentRotation}deg)
-    `;
-});
+      fallback.hidden =
+        img.complete && img.naturalWidth > 0;
+    }
 
-document.querySelector(".left").addEventListener("click", () => {
-    currentRotation += angle;
+    images.forEach(img => {
+      img.addEventListener("load", show);
+      img.addEventListener("error", show);
+    });
 
-    carousel.style.transform = `
-        rotateY(${currentRotation}deg)
-    `;
+    card.querySelector(".prev").addEventListener("click", () => {
+      index = (index - 1 + images.length) % images.length;
+      show();
+    });
+
+    card.querySelector(".next").addEventListener("click", () => {
+      index = (index + 1) % images.length;
+      show();
+    });
+
+    show();
+  });
+
+  // CERTIFICATE IMAGES
+  $$(".cert-card").forEach(card => {
+    const image = card.querySelector("img");
+
+    function update() {
+      card.classList.toggle(
+        "has-image",
+        image.complete && image.naturalWidth > 0
+      );
+    }
+
+    image.addEventListener("load", update);
+    image.addEventListener("error", update);
+    update();
+  });
+
+  // FULLSCREEN PROJECT DATA
+  const projectData = {
+    menu: {
+      title: "Menu Recipe Item",
+      description:
+        "Interactive recipe and menu browsing web application built using frontend and backend technologies.",
+      role: "Web Application Developer",
+      tech: [
+        "HTML", "CSS", "JavaScript", "PHP", "MySQL"
+      ]
+    },
+
+    skintone: {
+      title: "AI-Enhanced Facial Skin Tone-Adaptive Color Generator",
+      description:
+        "A full-stack Flask application recommending clothing colors based on detected facial skin tone, using image processing and responsive upload, analysis and result pages.",
+      role: "Full-stack Developer",
+      tech: [
+        "Python", "Flask", "HTML",
+        "CSS", "JavaScript", "Image Processing"
+      ]
+    },
+
+    tutoring: {
+      title: "Smart Tutoring",
+      description:
+        "Subject assessment, targeted tutor matching and real-time emotion engagement analysis. Developed using Flask and SQL, with documentation and SCRUM collaboration.",
+      role: "Full-stack Developer / Research Contributor",
+      tech: [
+        "Python", "Flask", "HTML",
+        "CSS", "JavaScript", "SQL", "SCRUM"
+      ],
+      publication:
+        "https://ieeexplore.ieee.org/document/10927932"
+    }
+  };
+
+  const modal = $("#projectModal");
+  const galleryImage = $("#galleryImage");
+  const galleryFallback = $("#galleryFallback");
+  const thumbnails = $("#galleryThumbnails");
+
+  let galleryImages = [];
+  let activeIndex = 0;
+  let lastFocus = null;
+
+  function showGallery(index) {
+    if (!galleryImages.length) return;
+
+    activeIndex =
+      (index + galleryImages.length) % galleryImages.length;
+
+    const item = galleryImages[activeIndex];
+
+    galleryFallback.hidden = true;
+    galleryImage.hidden = false;
+
+    galleryImage.onload = () => {
+      if (galleryImage.src === item.src) {
+        galleryImage.hidden = false;
+        galleryFallback.hidden = true;
+      }
+    };
+
+    galleryImage.onerror = () => {
+      if (galleryImage.src === item.src) {
+        galleryImage.hidden = true;
+        galleryFallback.hidden = false;
+      }
+    };
+
+    galleryImage.src = item.src;
+    galleryImage.alt = item.alt;
+
+    $("#galleryCounter").textContent =
+      String(activeIndex + 1).padStart(2, "0") +
+      " / " +
+      String(galleryImages.length).padStart(2, "0");
+
+    [...thumbnails.children].forEach((button, i) => {
+      const active = i === activeIndex;
+
+      button.classList.toggle("active", active);
+      button.setAttribute("aria-pressed", String(active));
+    });
+  }
+
+  function openProject(id) {
+    const data = projectData[id];
+
+    const card = cards.find(c =>
+      c.dataset.project === id
+    );
+
+    if (!data || !card) return;
+
+    lastFocus = document.activeElement;
+
+    $("#modalTitle").textContent = data.title;
+    $("#modalDescription").textContent = data.description;
+    $("#modalRole").textContent = data.role;
+
+    const tech = $("#modalTech");
+    tech.replaceChildren();
+
+    data.tech.forEach(value => {
+      const tag = document.createElement("span");
+      tag.textContent = value;
+      tech.appendChild(tag);
+    });
+
+    const publication = $("#modalPublication");
+
+    publication.hidden = !data.publication;
+
+    if (data.publication) {
+      publication.href = data.publication;
+    } else {
+      publication.removeAttribute("href");
+    }
+
+    galleryImages = [
+      ...card.querySelectorAll(".slides img")
+    ].map(img => ({
+      src: img.src,
+      alt: img.alt
+    }));
+
+    thumbnails.replaceChildren();
+
+    galleryImages.forEach((img, i) => {
+      const button = document.createElement("button");
+      button.className = "gallery-thumb";
+      button.type = "button";
+
+      button.setAttribute(
+        "aria-label",
+        "View screenshot " + (i + 1)
+      );
+
+      const picture = document.createElement("img");
+      picture.src = img.src;
+      picture.alt = "";
+
+      button.appendChild(picture);
+
+      button.addEventListener("click", () => {
+        showGallery(i);
+      });
+
+      thumbnails.appendChild(button);
+    });
+
+    modal.classList.add("show");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("modal-open");
+
+    showGallery(0);
+    $("#closeModal").focus();
+  }
+
+  function closeProject() {
+    if (!modal.classList.contains("show")) return;
+
+    modal.classList.remove("show");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("modal-open");
+
+    if (lastFocus) lastFocus.focus();
+  }
+
+  $$(".open-project").forEach(button => {
+    button.addEventListener("click", () => {
+      openProject(button.dataset.project);
+    });
+  });
+
+  $("#closeModal").addEventListener("click", closeProject);
+
+  modal.addEventListener("click", event => {
+    if (event.target === modal) closeProject();
+  });
+
+  $("#galleryPrev").addEventListener("click", () => {
+    showGallery(activeIndex - 1);
+  });
+
+  $("#galleryNext").addEventListener("click", () => {
+    showGallery(activeIndex + 1);
+  });
+
+  document.addEventListener("keydown", event => {
+    if (!modal.classList.contains("show")) return;
+
+    if (event.key === "Escape") {
+      closeProject();
+      return;
+    }
+
+    if (event.key === "ArrowLeft") {
+      event.preventDefault();
+      showGallery(activeIndex - 1);
+    }
+
+    if (event.key === "ArrowRight") {
+      event.preventDefault();
+      showGallery(activeIndex + 1);
+    }
+
+    if (event.key === "Tab") {
+      const focusables = [
+        ...modal.querySelectorAll(
+          'button:not([disabled]), a[href]'
+        )
+      ].filter(el => el.getClientRects().length);
+
+      if (!focusables.length) return;
+
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+
+      if (
+        event.shiftKey &&
+        document.activeElement === first
+      ) {
+        event.preventDefault();
+        last.focus();
+      } else if (
+        !event.shiftKey &&
+        document.activeElement === last
+      ) {
+        event.preventDefault();
+        first.focus();
+      }
+    }
+  });
+
+  // GOLD PARTICLES
+  const canvas = $("#particles");
+  const ctx = canvas.getContext("2d");
+
+  if (ctx && !reduce) {
+    let particles = [];
+    let width = 0;
+    let height = 0;
+    let frame = 0;
+
+    function resizeParticles() {
+      width = innerWidth;
+      height = innerHeight;
+
+      const dpr = Math.min(devicePixelRatio || 1, 2);
+
+      canvas.width = Math.round(width * dpr);
+      canvas.height = Math.round(height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      particles = Array.from({
+        length: width < 700 ? 22 : 55
+      }, () => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        radius: Math.random() * 1.5 + 0.4,
+        speed: Math.random() * 0.35 + 0.1,
+        alpha: Math.random() * 0.45 + 0.12,
+        phase: Math.random() * Math.PI * 2
+      }));
+    }
+
+    resizeParticles();
+
+    let previousWidth = innerWidth;
+
+    addEventListener("resize", () => {
+      if (innerWidth !== previousWidth) {
+        previousWidth = innerWidth;
+        resizeParticles();
+      }
+    });
+
+    function draw() {
+      if (!document.hidden) {
+        ctx.clearRect(0, 0, width, height);
+        frame++;
+
+        particles.forEach(p => {
+          p.y -= p.speed;
+
+          if (p.y < 0) {
+            p.y = height;
+            p.x = Math.random() * width;
+          }
+
+          const alpha = p.alpha * (
+            0.6 + 0.4 * Math.sin(
+              frame * 0.025 + p.phase
+            )
+          );
+
+          ctx.beginPath();
+
+          ctx.arc(
+            p.x, p.y, p.radius,
+            0, Math.PI * 2
+          );
+
+          ctx.fillStyle =
+            `rgba(255,210,70,${alpha})`;
+
+          ctx.fill();
+        });
+      }
+
+      requestAnimationFrame(draw);
+    }
+
+    draw();
+  }
+
+  // MOUSE GLOW
+  if (fine && !reduce) {
+    const glow = $("#mouseGlow");
+
+    let x = innerWidth / 2;
+    let y = innerHeight / 2;
+    let gx = x;
+    let gy = y;
+
+    document.addEventListener("pointermove", event => {
+      x = event.clientX;
+      y = event.clientY;
+      glow.style.opacity = "1";
+    }, { passive: true });
+
+    document.addEventListener("pointerleave", () => {
+      glow.style.opacity = "0";
+    });
+
+    function animateGlow() {
+      gx += (x - gx) * 0.1;
+      gy += (y - gy) * 0.1;
+
+      glow.style.left = gx + "px";
+      glow.style.top = gy + "px";
+
+      requestAnimationFrame(animateGlow);
+    }
+
+    animateGlow();
+  }
+
 });
 </script>
-
 </body>
 </html>
